@@ -34,13 +34,20 @@ const Hero = () => {
             >
               View My Work
             </motion.a>
-            <motion.button
+            {/* 
+              To enable CV download: 
+              1. Place your resume.pdf in the 'public' folder 
+              2. Change href to '/resume.pdf' 
+            */}
+            <motion.a
+              href="/Nikki's Resume.pdf"
+              download="Nikki's Resume.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-6 py-3 border border-white/20 rounded-full font-semibold hover:bg-white/5 transition-all flex items-center gap-2"
+              className="px-6 py-3 border border-white/20 rounded-full font-semibold hover:bg-white/5 transition-all flex items-center gap-2 cursor-pointer"
             >
               <FaDownload className="text-sm" /> Download CV
-            </motion.button>
+            </motion.a>
           </div>
         </motion.div>
 

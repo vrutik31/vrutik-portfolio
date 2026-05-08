@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { personalDetails } from '../data/portfolio';
-import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaLinkedin, FaGithub, FaTwitter } from 'react-icons/fa';
+import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const Contact = () => {
   return (
@@ -16,92 +16,82 @@ const Contact = () => {
           >
             Get In <span className="gradient-text">Touch</span>
           </motion.h2>
-          <p className="text-slate-400">Let's discuss your next project or just say hello!</p>
+          <p className="text-slate-400">Feel free to reach out for collaborations or just a friendly hello!</p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
-          {/* Info Side */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="space-y-8"
-          >
-            <div className="glass-card p-8 rounded-2xl flex items-start gap-6">
-              <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xl">
+        <div className="max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8">
+            <motion.a
+              href={`mailto:${personalDetails.email}`}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="glass-card p-8 rounded-3xl text-center group hover:border-primary/50 transition-all block"
+            >
+              <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center text-primary text-2xl mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <FaEnvelope />
               </div>
-              <div>
-                <h4 className="font-bold text-lg mb-1">Email Me</h4>
-                <p className="text-slate-400">{personalDetails.email}</p>
-              </div>
-            </div>
+              <h4 className="font-bold text-lg mb-2">Email</h4>
+              <p className="text-slate-400 text-sm break-all">{personalDetails.email}</p>
+            </motion.a>
 
-            <div className="glass-card p-8 rounded-2xl flex items-start gap-6">
-              <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary text-xl">
+            <motion.a
+              href={`tel:${personalDetails.phone}`}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="glass-card p-8 rounded-3xl text-center group hover:border-secondary/50 transition-all block"
+            >
+              <div className="w-16 h-16 rounded-2xl bg-secondary/20 flex items-center justify-center text-secondary text-2xl mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <FaPhoneAlt />
               </div>
-              <div>
-                <h4 className="font-bold text-lg mb-1">Call Me</h4>
-                <p className="text-slate-400">{personalDetails.phone}</p>
-              </div>
-            </div>
+              <h4 className="font-bold text-lg mb-2">Call</h4>
+              <p className="text-slate-400 text-sm">{personalDetails.phone}</p>
+            </motion.a>
 
-            <div className="glass-card p-8 rounded-2xl flex items-start gap-6">
-              <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xl">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="glass-card p-8 rounded-3xl text-center group hover:border-primary/50 transition-all"
+            >
+              <div className="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center text-primary text-2xl mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <FaMapMarkerAlt />
               </div>
-              <div>
-                <h4 className="font-bold text-lg mb-1">Location</h4>
-                <p className="text-slate-400">{personalDetails.location}</p>
-              </div>
-            </div>
-          </motion.div>
+              <h4 className="font-bold text-lg mb-2">Location</h4>
+              <p className="text-slate-400 text-sm">{personalDetails.location}</p>
+            </motion.div>
+          </div>
 
-          {/* Form Side */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="glass-card p-8 rounded-3xl"
+            transition={{ delay: 0.4 }}
+            className="mt-16 text-center"
           >
-            <form className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-slate-400">Name</label>
-                  <input 
-                    type="text" 
-                    placeholder="John Doe"
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-primary outline-none transition-all"
-                  />
-                </div>
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-slate-400">Email</label>
-                  <input 
-                    type="email" 
-                    placeholder="john@example.com"
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-primary outline-none transition-all"
-                  />
-                </div>
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-slate-400">Subject</label>
-                <input 
-                  type="text" 
-                  placeholder="How can I help?"
-                  className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-primary outline-none transition-all"
-                />
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-slate-400">Message</label>
-                <textarea 
-                  rows="4"
-                  placeholder="Your message here..."
-                  className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-primary outline-none transition-all resize-none"
-                ></textarea>
-              </div>
-              <button className="w-full btn-primary py-4">Send Message</button>
-            </form>
+            <p className="text-slate-500 mb-8">Follow me on social media</p>
+            <div className="flex justify-center gap-6">
+              <a 
+                href={personalDetails.linkedin} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="w-14 h-14 rounded-2xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all text-2xl"
+              >
+                <FaLinkedin />
+              </a>
+              <a 
+                href={personalDetails.github} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="w-14 h-14 rounded-2xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all text-2xl"
+              >
+                <FaGithub />
+              </a>
+            </div>
           </motion.div>
         </div>
       </div>
@@ -112,28 +102,17 @@ const Contact = () => {
 export const Footer = () => {
   return (
     <footer className="py-12 px-6 border-t border-white/5">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
         <div>
           <h2 className="text-2xl font-bold gradient-text mb-2">Nikki.</h2>
           <p className="text-slate-500 text-sm">© 2026 Nikki Sahu. All rights reserved.</p>
         </div>
 
-        <div className="flex gap-6">
-          <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
-            <FaLinkedin />
-          </a>
-          <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
-            <FaGithub />
-          </a>
-          <a href="#" className="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-primary transition-all">
-            <FaTwitter />
-          </a>
-        </div>
-
-        <div className="flex gap-8 text-sm text-slate-500">
+        <div className="flex gap-8 text-sm text-slate-500 font-medium">
           <a href="#home" className="hover:text-white transition-colors">Home</a>
           <a href="#projects" className="hover:text-white transition-colors">Projects</a>
           <a href="#about" className="hover:text-white transition-colors">About</a>
+          <a href="#contact" className="hover:text-white transition-colors">Contact</a>
         </div>
       </div>
     </footer>

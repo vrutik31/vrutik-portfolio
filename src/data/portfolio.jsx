@@ -16,10 +16,11 @@ import {
   SiHive, 
   SiPostman, 
   SiFramer, 
-  SiTailwindcss, 
   SiJavascript,
   SiFirebase, 
-  SiFlutter 
+  SiFlutter,
+  SiAppstore,
+  SiGoogleplay
 } from 'react-icons/si';
 
 export const personalDetails = {
@@ -28,7 +29,9 @@ export const personalDetails = {
   phone: "9664753223",
   email: "sahunikki84808@gmail.com",
   location: "Ahmedabad, Gujarat",
-  summary: "Experienced Android and Flutter developer with 3+ years of expertise in building robust, high-performance mobile applications. Passionate about creating seamless user experiences and efficient backend integrations."
+  summary: "Experienced Android and Flutter developer with 3+ years of expertise in building robust, high-performance mobile applications. Passionate about creating seamless user experiences and efficient backend integrations.",
+  linkedin: "https://www.linkedin.com/in/nikki-sahu-a6038b183?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  github: "https://github.com/Nikkisahu"
 };
 
 export const skills = [
@@ -43,7 +46,6 @@ export const skills = [
   { name: "Payment Gateways", icon: <SiJavascript className="text-yellow-400" />, category: "Integration" },
   { name: "Git / GitHub", icon: <FaGithub className="text-white" />, category: "Tools" },
   { name: "MVVM Architecture", icon: <FaBriefcase className="text-purple-400" />, category: "Architecture" },
-  { name: "Tailwind CSS", icon: <SiTailwindcss className="text-cyan-400" />, category: "Web" },
 ];
 
 export const experience = [
@@ -85,7 +87,9 @@ export const projects = [
     features: ["Coupons", "Wallet System", "Firebase Cloud Messaging (FCM)", "Referral Code System"],
     responsibilities: ["Developed core app features", "Implemented push notifications", "Worked on coupons and referral systems"],
     tech: ["Flutter", "Dart", "Firebase FCM", "REST APIs"],
-    category: "E-commerce"
+    category: "E-commerce",
+    appstore: "https://apps.apple.com/in/app/tradebridge/id1522137937",
+    playstore: "https://play.google.com/store/apps/details?id=com.ashapura.tradebridge&pcampaignid=web_share"
   },
   {
     id: 2,
@@ -95,7 +99,8 @@ export const projects = [
     features: ["Issue Ticketing System", "Corrective Action Report (CAR)", "Kaizen Management", "To-Do Module", "Project Management", "Call Logs"],
     responsibilities: ["Developed multiple workflow modules", "Implemented notification systems", "Improved operational management features"],
     tech: ["Flutter", "Firebase", "Project Management"],
-    category: "Enterprise"
+    category: "Enterprise",
+    appstore: "#"
   },
   {
     id: 3,
@@ -105,7 +110,9 @@ export const projects = [
     features: ["Order & Inventory Tracking", "Real-time stock monitoring", "Encrypted Transactions", "Firebase Notifications"],
     responsibilities: ["Developed mentoring chat system", "App-to-App Calling", "Real-time notifications"],
     tech: ["Flutter", "Inventory Management", "Real-time Monitoring"],
-    category: "Utility"
+    category: "Utility",
+    appstore: "https://apps.apple.com/in/app/lp-superstar/id6752997406",
+    playstore: "https://play.google.com/store/apps/details?id=com.innovura.lp_screw&pcampaignid=web_share"
   },
   {
     id: 4,
@@ -117,7 +124,9 @@ export const projects = [
     features: ["Product Discovery", "Bidding System", "Cart & Checkout", "Order Management", "Wallet/Credit System", "Subscription Support", "Online Payments"],
     responsibilities: ["Built buyer/seller journeys", "Integrated multiple payment gateways (Razorpay, PayU, HDFC)", "Implemented dynamic payment configurations", "Resolved Android dependency/build issues"],
     tech: ["Flutter", "Dart", "Firebase", "REST APIs", "Razorpay", "PayU", "HDFC Payment"],
-    category: "E-commerce"
+    category: "E-commerce",
+    appstore: "https://apps.apple.com/in/app/tradezapp-aapka-digital-store/id6742277787",
+    playstore: "https://play.google.com/store/apps/details?id=com.tradezapp.app&pcampaignid=web_share"
   },
   {
     id: 5,
@@ -128,7 +137,8 @@ export const projects = [
     features: ["Smart Call Log Tracking", "Dual-SIM Support", "Call Recording Folder Selection", "Audit Logs with Export", "Battery Optimization Guidance", "Secure Account Access"],
     responsibilities: ["Designed for phone-based communication teams", "Implemented secure logs and export functionality"],
     tech: ["Flutter", "Android SDK", "Local Storage", "Audit Logs"],
-    category: "Communication"
+    category: "Communication",
+    playstore: "#"
   },
   {
     id: 6,
@@ -139,7 +149,9 @@ export const projects = [
     features: ["Instant Mentoring", "Skill Development Resources", "Job Preparation Tools", "App-to-App Calling using ZEGOCLOUD", "Real-time Chat using Firebase"],
     responsibilities: ["Built mentoring chat system", "Implemented app calling", "Added real-time notifications"],
     tech: ["Flutter", "ZEGOCLOUD", "Firebase Chat", "FCM"],
-    category: "Education"
+    category: "Education",
+    appstore: "https://apps.apple.com/in/app/menta-career-job-mentoring/id6737476074",
+    playstore: "https://play.google.com/store/apps/details?id=com.menta.application&pcampaignid=web_share"
   },
   {
     id: 7,
@@ -150,6 +162,19 @@ export const projects = [
     features: ["Book Purchase", "Subscription Access", "Custom ePub Viewer", "Offline Reading Support", "Firebase Notifications"],
     responsibilities: ["Developed core app features", "Worked on chat/calling/notification systems"],
     tech: ["Flutter", "SQLite", "ePub Viewer", "Firebase"],
-    category: "Content"
+    category: "Content",
+    appstore: "https://apps.apple.com/in/app/pustakam/id6763243733",
+    playstore: "https://play.google.com/store/apps/details?id=com.app.pustakam&pcampaignid=web_share"
+  },
+  {
+    id: 8,
+    title: "Medibleep",
+    platform: "iOS",
+    description: "Healthcare communication platform for medical professionals.",
+    features: ["Secure Messaging", "Healthcare Integration", "Real-time Updates"],
+    responsibilities: ["Lead iOS Development", "Implemented security protocols"],
+    tech: ["Flutter", "iOS SDK", "Security"],
+    category: "Healthcare",
+    appstore: "https://apps.apple.com/in/app/medibleep/id6746753462"
   }
 ];

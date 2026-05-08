@@ -23,6 +23,10 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' },
   ];
 
+  const handleLinkClick = () => {
+    setIsOpen(false);
+  };
+
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass py-4' : 'bg-transparent py-6'}`}>
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
@@ -46,7 +50,6 @@ const Navbar = () => {
               className="nav-link"
             >
               {link.name}
-              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
             </motion.a>
           ))}
         </div>
@@ -72,7 +75,7 @@ const Navbar = () => {
                   key={link.name}
                   href={link.href}
                   className="text-lg text-slate-300 hover:text-white"
-                  onClick={() => setIsOpen(false)}
+                  onClick={handleLinkClick}
                 >
                   {link.name}
                 </a>

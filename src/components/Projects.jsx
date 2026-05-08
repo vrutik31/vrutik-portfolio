@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { projects } from '../data/portfolio';
-import { FaExternalLinkAlt, FaGithub, FaTimes, FaCheckCircle, FaProjectDiagram } from 'react-icons/fa';
+import { FaTimes, FaCheckCircle, FaProjectDiagram, FaExternalLinkAlt } from 'react-icons/fa';
+import { SiAppstore, SiGoogleplay } from 'react-icons/si';
 
 const ProjectModal = ({ project, onClose }) => {
   if (!project) return null;
@@ -55,13 +56,6 @@ const ProjectModal = ({ project, onClose }) => {
                   ))}
                 </div>
               </div>
-
-              {project.year && (
-                <div>
-                  <h4 className="text-white font-bold mb-1">Duration</h4>
-                  <p className="text-slate-400">{project.year}</p>
-                </div>
-              )}
             </div>
           </div>
 
@@ -93,13 +87,33 @@ const ProjectModal = ({ project, onClose }) => {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/10 flex gap-4">
-          <button className="btn-primary flex items-center gap-2">
-            <FaExternalLinkAlt /> Live Preview
-          </button>
-          {/* <button className="px-6 py-3 bg-white/5 hover:bg-white/10 text-white rounded-full transition-all flex items-center gap-2">
-            <FaGithub /> Source Code
-          </button> */}
+        {/* Action Buttons */}
+        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row gap-4">
+          {project.playstore && project.playstore !== '#' && (
+            <a 
+              href={project.playstore} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="btn-primary flex items-center justify-center gap-2 px-8 py-4"
+            >
+              <SiGoogleplay /> Live Preview (Android)
+            </a>
+          )}
+          {project.appstore && project.appstore !== '#' && (
+            <a 
+              href={project.appstore} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="btn-primary flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600"
+            >
+              <SiAppstore /> Live Preview (iOS)
+            </a>
+          )}
+          {!project.playstore && !project.appstore && (
+            <button className="btn-primary flex items-center justify-center gap-2 px-8 py-4 opacity-50 cursor-not-allowed">
+              <FaExternalLinkAlt /> Live Preview Unavailable
+            </button>
+          )}
         </div>
       </motion.div>
     </motion.div>
@@ -166,7 +180,7 @@ const Projects = () => {
                 {/* Mockup Image Placeholder */}
                 <div className="h-56 bg-gradient-to-br from-slate-800 to-slate-950 flex flex-col items-center justify-center p-6 relative overflow-hidden">
                    <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                   <h3 className="text-3xl font-bold text-white/10 group-hover:text-primary/20 transition-all group-hover:scale-110 uppercase tracking-widest">{project.title}</h3>
+                   <h3 className="text-3xl font-bold text-white/10 group-hover:text-primary/20 transition-all group-hover:scale-110 uppercase tracking-widest text-center">{project.title}</h3>
                    <span className="mt-4 text-xs text-slate-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity">CLICK TO VIEW DETAILS</span>
                 </div>
 
