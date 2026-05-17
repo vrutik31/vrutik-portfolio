@@ -22,7 +22,7 @@ const ProjectModal = ({ project, onClose }) => {
         className="glass-card max-w-4xl w-full max-h-[90vh] overflow-y-auto p-8 md:p-12 relative"
         onClick={(e) => e.stopPropagation()}
       >
-        <button 
+        <button
           onClick={onClose}
           className="absolute top-6 right-6 text-slate-400 hover:text-white text-2xl transition-colors"
         >
@@ -89,27 +89,37 @@ const ProjectModal = ({ project, onClose }) => {
 
         {/* Action Buttons */}
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row gap-4">
-          {project.playstore && project.playstore !== '#' && (
-            <a 
-              href={project.playstore} 
-              target="_blank" 
-              rel="noopener noreferrer" 
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary flex items-center justify-center gap-2 px-8 py-4"
+            >
+              <FaExternalLinkAlt /> Visit Live Website
+            </a>
+          )}
+          {project.playstore && project.playstore !== '#' && !project.link && (
+            <a
+              href={project.playstore}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-primary flex items-center justify-center gap-2 px-8 py-4"
             >
               <SiGoogleplay /> Live Preview (Android)
             </a>
           )}
-          {project.appstore && project.appstore !== '#' && (
-            <a 
-              href={project.appstore} 
-              target="_blank" 
-              rel="noopener noreferrer" 
+          {project.appstore && project.appstore !== '#' && !project.link && (
+            <a
+              href={project.appstore}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-primary flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600"
             >
               <SiAppstore /> Live Preview (iOS)
             </a>
           )}
-          {!project.playstore && !project.appstore && (
+          {!project.playstore && !project.appstore && !project.link && (
             <button className="btn-primary flex items-center justify-center gap-2 px-8 py-4 opacity-50 cursor-not-allowed">
               <FaExternalLinkAlt /> Live Preview Unavailable
             </button>
@@ -125,15 +135,15 @@ const Projects = () => {
   const [selectedProject, setSelectedProject] = useState(null);
   const categories = ['All', ...new Set(projects.map(p => p.category))];
 
-  const filteredProjects = filter === 'All' 
-    ? projects 
+  const filteredProjects = filter === 'All'
+    ? projects
     : projects.filter(p => p.category === filter);
 
   return (
     <section id="projects" className="section-padding">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -150,18 +160,17 @@ const Projects = () => {
             <button
               key={cat}
               onClick={() => setFilter(cat)}
-              className={`px-6 py-2 rounded-full border transition-all duration-300 ${
-                filter === cat 
-                ? 'bg-primary border-primary text-white shadow-lg shadow-primary/20' 
-                : 'border-white/10 text-slate-400 hover:border-primary/50'
-              }`}
+              className={`px-6 py-2 rounded-full border transition-all duration-300 ${filter === cat
+                  ? 'bg-primary border-primary text-white shadow-lg shadow-primary/20'
+                  : 'border-white/10 text-slate-400 hover:border-primary/50'
+                }`}
             >
               {cat}
             </button>
           ))}
         </div>
 
-        <motion.div 
+        <motion.div
           layout
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
@@ -178,10 +187,14 @@ const Projects = () => {
                 onClick={() => setSelectedProject(project)}
               >
                 {/* Mockup Image Placeholder */}
-                <div className="h-56 bg-gradient-to-br from-slate-800 to-slate-950 flex flex-col items-center justify-center p-6 relative overflow-hidden">
-                   <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                   <h3 className="text-3xl font-bold text-white/10 group-hover:text-primary/20 transition-all group-hover:scale-110 uppercase tracking-widest text-center">{project.title}</h3>
-                   <span className="mt-4 text-xs text-slate-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity">CLICK TO VIEW DETAILS</span>
+                <div className="h-56 bg-[#747A96] flex flex-col items-center justify-center p-6 relative overflow-hidden">
+                  <div className="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+                  {project.image ? (
+                    <img src={project.image} alt={project.title} className="w-full h-full object-contain p-8 relative z-0 group-hover:scale-105 transition-transform duration-500" />
+                  ) : (
+                    <h3 className="text-3xl font-bold text-white group-hover:text-primary transition-all group-hover:scale-110 uppercase tracking-widest text-center">{project.title}</h3>
+                  )}
+                  {!project.image && <span className="mt-4 text-xs text-white font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity">CLICK TO VIEW DETAILS</span>}
                 </div>
 
                 <div className="p-8">
@@ -194,7 +207,7 @@ const Projects = () => {
                   <p className="text-slate-400 text-sm mb-6 line-clamp-2 leading-relaxed">
                     {project.description}
                   </p>
-                  
+
                   <div className="flex flex-wrap gap-2 mb-8">
                     {project.tech.slice(0, 3).map(t => (
                       <span key={t} className="text-[10px] text-slate-400 bg-white/5 border border-white/10 px-2 py-1 rounded">
@@ -216,9 +229,9 @@ const Projects = () => {
 
       <AnimatePresence>
         {selectedProject && (
-          <ProjectModal 
-            project={selectedProject} 
-            onClose={() => setSelectedProject(null)} 
+          <ProjectModal
+            project={selectedProject}
+            onClose={() => setSelectedProject(null)}
           />
         )}
       </AnimatePresence>

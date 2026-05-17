@@ -22,7 +22,7 @@ const Hero = () => {
           </h1>
           <p className="text-xl md:text-2xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
             A <span className="text-white">{personalDetails.role}</span> specialized in building high-performance 
-            Android & Flutter applications.
+            web applications and responsive user interfaces.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -39,15 +39,17 @@ const Hero = () => {
               1. Place your resume.pdf in the 'public' folder 
               2. Change href to '/resume.pdf' 
             */}
+            {/* 
             <motion.a
-              href="/Nikki's Resume.pdf"
-              download="Nikki's Resume.pdf"
+              href="/Vrutik_Hirpara_Resume.pdf"
+              download="Vrutik_Hirpara_Resume.pdf"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-6 py-3 border border-white/20 rounded-full font-semibold hover:bg-white/5 transition-all flex items-center gap-2 cursor-pointer"
             >
               <FaDownload className="text-sm" /> Download CV
-            </motion.a>
+            </motion.a> 
+            */}
           </div>
         </motion.div>
 

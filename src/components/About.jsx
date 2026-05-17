@@ -17,10 +17,10 @@ const About = () => {
           <p className="text-lg text-slate-400 mb-8 leading-relaxed">
             {personalDetails.summary}
           </p>
-          <div className="grid grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
               <p className="text-slate-500 text-sm uppercase tracking-wider mb-1">Email</p>
-              <p className="text-white font-medium break-all">{personalDetails.email}</p>
+              <a href={`mailto:${personalDetails.email}`} className="text-white font-medium break-all hover:text-primary transition-colors">{personalDetails.email}</a>
             </div>
             <div>
               <p className="text-slate-500 text-sm uppercase tracking-wider mb-1">Location</p>
@@ -28,7 +28,7 @@ const About = () => {
             </div>
             <div>
               <p className="text-slate-500 text-sm uppercase tracking-wider mb-1">Experience</p>
-              <p className="text-white font-medium">3+ Years</p>
+              <p className="text-white font-medium">1+ Years</p>
             </div>
             <div>
               <p className="text-slate-500 text-sm uppercase tracking-wider mb-1">Role</p>
@@ -43,7 +43,7 @@ const About = () => {
           viewport={{ once: true }}
           className="relative group"
         >
-          <div className="aspect-square glass-card rounded-3xl overflow-hidden flex flex-col items-center justify-center p-12 text-center relative">
+          <div className="aspect-auto md:aspect-square glass-card rounded-3xl overflow-hidden flex flex-col items-center justify-center p-6 sm:p-12 text-center relative py-12">
              {/* Background Decoration */}
              <div className="absolute -top-10 -right-10 text-[12rem] text-primary/5 font-mono select-none pointer-events-none group-hover:text-primary/10 transition-colors duration-500">
                {"</>"}

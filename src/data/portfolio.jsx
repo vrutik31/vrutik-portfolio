@@ -6,74 +6,73 @@ import {
   FaMapMarkerAlt,
   FaBriefcase,
   FaGraduationCap,
-  FaAndroid,
-  FaJava,
-  FaGitAlt
+  FaReact,
+  FaHtml5,
+  FaCss3Alt,
+  FaCertificate
 } from 'react-icons/fa';
 import { 
-  SiDart, 
-  SiSqlite, 
-  SiHive, 
-  SiPostman, 
-  SiFramer, 
-  SiJavascript,
-  SiFirebase, 
-  SiFlutter,
-  SiAppstore,
-  SiGoogleplay
+  SiNextdotjs, 
+  SiJavascript, 
+  SiTailwindcss, 
+  SiMysql, 
+  SiNodedotjs, 
+  SiExpress, 
+  SiFramer
 } from 'react-icons/si';
 
 export const personalDetails = {
-  name: "Nikki Sahu",
+  name: "Vrutik Hirpara",
   role: "Software Developer",
-  phone: "9664753223",
-  email: "sahunikki84808@gmail.com",
+  phone: "+91 7383720075",
+  email: "vrutikhirpara01@gmail.com",
   location: "Ahmedabad, Gujarat",
-  summary: "Experienced Android and Flutter developer with 3+ years of expertise in building robust, high-performance mobile applications. Passionate about creating seamless user experiences and efficient backend integrations.",
-  linkedin: "https://www.linkedin.com/in/nikki-sahu-a6038b183?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
-  github: "https://github.com/Nikkisahu"
+  summary: "Detail-oriented Software Developer with a strong foundation in React.js, Next.js, JavaScript, HTML, CSS, Tailwind CSS, and MySQL. Currently working at Coding Cloud, focused on modern web development and responsive user experiences. Eager to contribute technical expertise in a challenging and innovative environment.",
+  linkedin: "https://linkedin.com/in/vrutik-hirpara",
+  github: "https://github.com/vrutik-hirpara"
 };
 
 export const skills = [
-  { name: "Flutter", icon: <SiFlutter className="text-blue-400" />, category: "Mobile" },
-  { name: "Dart", icon: <SiDart className="text-blue-500" />, category: "Mobile" },
-  { name: "Android Development", icon: <FaAndroid className="text-green-500" />, category: "Mobile" },
-  { name: "Core Java", icon: <FaJava className="text-red-500" />, category: "Mobile" },
-  { name: "Firebase", icon: <SiFirebase className="text-yellow-500" />, category: "Backend" },
-  { name: "REST APIs", icon: <SiPostman className="text-orange-500" />, category: "Backend" },
-  { name: "SQLite / Hive", icon: <SiSqlite className="text-blue-300" />, category: "Database" },
-  { name: "State Management", icon: <SiFramer className="text-pink-500" />, category: "Architecture" },
-  { name: "Payment Gateways", icon: <SiJavascript className="text-yellow-400" />, category: "Integration" },
-  { name: "Git / GitHub", icon: <FaGithub className="text-white" />, category: "Tools" },
-  { name: "MVVM Architecture", icon: <FaBriefcase className="text-purple-400" />, category: "Architecture" },
+  { name: "React.js", icon: <FaReact className="text-blue-400" />, category: "Frontend" },
+  { name: "Next.js", icon: <SiNextdotjs className="text-white" />, category: "Frontend" },
+  { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" />, category: "Language" },
+  { name: "HTML5", icon: <FaHtml5 className="text-orange-500" />, category: "Frontend" },
+  { name: "CSS3", icon: <FaCss3Alt className="text-blue-500" />, category: "Frontend" },
+  { name: "Tailwind CSS", icon: <SiTailwindcss className="text-teal-400" />, category: "Frontend" },
+  { name: "Framer Motion", icon: <SiFramer className="text-pink-500" />, category: "Animation" },
+  { name: "MySQL", icon: <SiMysql className="text-blue-300" />, category: "Database" },
+  { name: "Node.js", icon: <SiNodedotjs className="text-green-500" />, category: "Backend" },
+  { name: "Express.js", icon: <SiExpress className="text-gray-400" />, category: "Backend" },
+  { name: "GitHub", icon: <FaGithub className="text-white" />, category: "Tools" }
 ];
 
 export const experience = [
   {
-    company: "Innovura Technologies Private Limited",
-    role: "Flutter Developer",
-    duration: "May 2025 – Present",
-    description: "Leading mobile app development using Flutter and Dart. Implementing complex features like real-time notifications and payment integrations."
-  },
-  {
-    company: "Maxgen Technologies Private Limited",
-    role: "Flutter Developer",
-    duration: "Jan 2023 – April 2025",
-    description: "Developed and maintained multiple mobile applications. Focused on UI consistency, state management, and API integrations."
+    company: "Coding Cloud",
+    role: "Frontend Developer",
+    duration: "Present",
+    description: "Developing modern and responsive web applications using React.js and Next.js. Building reusable UI components with Tailwind CSS. Working with JavaScript for dynamic frontend functionality and asynchronous operations. Converting UI/UX designs into optimized and responsive web pages. Improving website performance and user experience across devices.",
+    link: "https://codingcloud.co.in"
   }
 ];
 
 export const education = [
   {
-    institution: "Swami Narayan University",
-    degree: "Degree in Information Technology",
-    year: "Expected Completion: 2026",
+    institution: "Ganpat University",
+    degree: "B.Tech (Information Technology)",
+    year: "Aug 2022 – Present",
     icon: <FaGraduationCap />
   },
   {
-    institution: "Swami Narayan College Of Engineering",
-    degree: "Diploma in Information Technology",
-    year: "2022",
+    institution: "Shri Vashishtha Vidhyalaya, Surat, Gujarat",
+    degree: "Higher Secondary Education (HSC)",
+    year: "Jun 2021 – Mar 2022",
+    icon: <FaBriefcase />
+  },
+  {
+    institution: "Shri Vashishtha Vidhyalaya, Surat, Gujarat",
+    degree: "Secondary Education (SSC)",
+    year: "Jun 2019 – Mar 2020",
     icon: <FaBriefcase />
   }
 ];
@@ -81,100 +80,57 @@ export const education = [
 export const projects = [
   {
     id: 1,
-    title: "TradeBridge",
-    platform: "Android & iOS",
-    description: "Agri-commodity e-commerce B2B platform for small & medium businesses in India.",
-    features: ["Coupons", "Wallet System", "Firebase Cloud Messaging (FCM)", "Referral Code System"],
-    responsibilities: ["Developed core app features", "Implemented push notifications", "Worked on coupons and referral systems"],
-    tech: ["Flutter", "Dart", "Firebase FCM", "REST APIs"],
-    category: "E-commerce",
-    appstore: "https://apps.apple.com/in/app/tradebridge/id1522137937",
-    playstore: "https://play.google.com/store/apps/details?id=com.ashapura.tradebridge&pcampaignid=web_share"
+    title: "Coding Cloud",
+    platform: "Web",
+    description: "Developed modern, responsive, and performance-optimized web interfaces using React.js, Next.js, JavaScript, and Tailwind CSS. Built reusable UI components, integrated REST APIs, implemented JWT-based authentication, and developed secure payment integration features while creating smooth and interactive user experiences with Framer Motion.",
+    features: [
+      "Built responsive and mobile-friendly UI components",
+      "Integrated REST APIs and dynamic data rendering",
+      "Implemented secure JWT Authentication",
+      "Developed payment gateway integration features",
+      "Improved website performance and user experience",
+      "Created animations, hover effects, and modern layouts",
+      "Worked with scalable component-based architecture",
+      "Focused on SEO-friendly and clean frontend development"
+    ],
+    responsibilities: [
+      "Frontend Architecture & Development",
+      "API Integration & Authentication",
+      "UI/UX Implementation & Animation",
+      "Performance Optimization"
+    ],
+    tech: ["React.js", "Next.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion", "REST APIs", "JWT Authentication", "GitHub"],
+    category: "Web Development",
+    appstore: "#",
+    playstore: "#",
+    link: "https://codingcloud.co.in",
+    image: "/logo.png"
   },
   {
     id: 2,
-    title: "ConnectWell-CIS",
-    platform: "iOS",
-    description: "Continuous Improvement System designed to streamline operations and improve organizational productivity.",
-    features: ["Issue Ticketing System", "Corrective Action Report (CAR)", "Kaizen Management", "To-Do Module", "Project Management", "Call Logs"],
-    responsibilities: ["Developed multiple workflow modules", "Implemented notification systems", "Improved operational management features"],
-    tech: ["Flutter", "Firebase", "Project Management"],
-    category: "Enterprise",
-    appstore: "#"
-  },
-  {
-    id: 3,
-    title: "LP Superstar",
-    platform: "Android & iOS",
-    description: "Platform related to manufacturing and inventory/sales management.",
-    features: ["Order & Inventory Tracking", "Real-time stock monitoring", "Encrypted Transactions", "Firebase Notifications"],
-    responsibilities: ["Developed mentoring chat system", "App-to-App Calling", "Real-time notifications"],
-    tech: ["Flutter", "Inventory Management", "Real-time Monitoring"],
-    category: "Utility",
-    appstore: "https://apps.apple.com/in/app/lp-superstar/id6752997406",
-    playstore: "https://play.google.com/store/apps/details?id=com.innovura.lp_screw&pcampaignid=web_share"
-  },
-  {
-    id: 4,
-    title: "TradeZapp",
-    platform: "Android & iOS",
-    year: "2025-2026",
-    role: "Flutter Developer",
-    description: "B2B/B2C mobile commerce platform with separate buyer and seller experiences.",
-    features: ["Product Discovery", "Bidding System", "Cart & Checkout", "Order Management", "Wallet/Credit System", "Subscription Support", "Online Payments"],
-    responsibilities: ["Built buyer/seller journeys", "Integrated multiple payment gateways (Razorpay, PayU, HDFC)", "Implemented dynamic payment configurations", "Resolved Android dependency/build issues"],
-    tech: ["Flutter", "Dart", "Firebase", "REST APIs", "Razorpay", "PayU", "HDFC Payment"],
-    category: "E-commerce",
-    appstore: "https://apps.apple.com/in/app/tradezapp-aapka-digital-store/id6742277787",
-    playstore: "https://play.google.com/store/apps/details?id=com.tradezapp.app&pcampaignid=web_share"
-  },
-  {
-    id: 5,
-    title: "CallOS",
-    platform: "Android",
-    year: "2025-2026",
-    description: "Business call management and audit-friendly call tracking application designed for teams.",
-    features: ["Smart Call Log Tracking", "Dual-SIM Support", "Call Recording Folder Selection", "Audit Logs with Export", "Battery Optimization Guidance", "Secure Account Access"],
-    responsibilities: ["Designed for phone-based communication teams", "Implemented secure logs and export functionality"],
-    tech: ["Flutter", "Android SDK", "Local Storage", "Audit Logs"],
-    category: "Communication",
+    title: "Enterprise Role-Based HR & Admin Panel",
+    platform: "Web",
+    description: "Developed a complete Role-Based HR & Admin Management System for a car PPF company. The platform centralizes employee management, HR operations, attendance tracking, salary payouts, sales activities, travel planning, and expense management within a secure admin dashboard.",
+    features: [
+      "Department & Role Management",
+      "Office Branch Management",
+      "Employee & HR Management",
+      "Leave & Attendance Management",
+      "Salary Payout System",
+      "Sales & Lead Tracking",
+      "Travel Planning & Expense Management"
+    ],
+    responsibilities: [
+      "Developed complete frontend architecture in React.js",
+      "Implemented dynamic role-based routing and protected pages",
+      "Built responsive UI for desktop, tablet, and mobile devices",
+      "Integrated secure JWT Authentication and REST APIs",
+      "Created reusable and scalable component structure",
+      "Maintained client confidentiality throughout the project"
+    ],
+    tech: ["React.js", "JavaScript", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "Axios"],
+    category: "Enterprise Dashboard",
+    appstore: "#",
     playstore: "#"
-  },
-  {
-    id: 6,
-    title: "Menta",
-    platform: "Android & iOS",
-    year: "2023-2024",
-    description: "Career mentoring platform for students and job seekers with real-time features.",
-    features: ["Instant Mentoring", "Skill Development Resources", "Job Preparation Tools", "App-to-App Calling using ZEGOCLOUD", "Real-time Chat using Firebase"],
-    responsibilities: ["Built mentoring chat system", "Implemented app calling", "Added real-time notifications"],
-    tech: ["Flutter", "ZEGOCLOUD", "Firebase Chat", "FCM"],
-    category: "Education",
-    appstore: "https://apps.apple.com/in/app/menta-career-job-mentoring/id6737476074",
-    playstore: "https://play.google.com/store/apps/details?id=com.menta.application&pcampaignid=web_share"
-  },
-  {
-    id: 7,
-    title: "Pustakam",
-    platform: "Android & iOS",
-    year: "2024-2025",
-    description: "E-book application with purchasing and subscription functionality.",
-    features: ["Book Purchase", "Subscription Access", "Custom ePub Viewer", "Offline Reading Support", "Firebase Notifications"],
-    responsibilities: ["Developed core app features", "Worked on chat/calling/notification systems"],
-    tech: ["Flutter", "SQLite", "ePub Viewer", "Firebase"],
-    category: "Content",
-    appstore: "https://apps.apple.com/in/app/pustakam/id6763243733",
-    playstore: "https://play.google.com/store/apps/details?id=com.app.pustakam&pcampaignid=web_share"
-  },
-  {
-    id: 8,
-    title: "Medibleep",
-    platform: "iOS",
-    description: "Healthcare communication platform for medical professionals.",
-    features: ["Secure Messaging", "Healthcare Integration", "Real-time Updates"],
-    responsibilities: ["Lead iOS Development", "Implemented security protocols"],
-    tech: ["Flutter", "iOS SDK", "Security"],
-    category: "Healthcare",
-    appstore: "https://apps.apple.com/in/app/medibleep/id6746753462"
   }
 ];

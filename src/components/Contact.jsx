@@ -37,7 +37,7 @@ const Contact = () => {
             </motion.a>
 
             <motion.a
-              href={`tel:${personalDetails.phone}`}
+              href={`tel:${personalDetails.phone.replaceAll(' ', '')}`}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -104,8 +104,9 @@ export const Footer = () => {
     <footer className="py-12 px-6 border-t border-white/5">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
         <div>
-          <h2 className="text-2xl font-bold gradient-text mb-2">Nikki.</h2>
-          <p className="text-slate-500 text-sm">© 2026 Nikki Sahu. All rights reserved.</p>
+          <h2 className="text-2xl font-bold gradient-text mb-2">Vrutik.</h2>
+          <p className="text-slate-500 text-sm">© 2026 Vrutik Hirpara</p>
+         
         </div>
 
         <div className="flex gap-8 text-sm text-slate-500 font-medium">

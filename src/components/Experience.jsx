@@ -53,7 +53,13 @@ const Experience = () => {
                     <h3 className="text-2xl font-bold text-white mb-1 group-hover:text-primary transition-colors">{exp.role}</h3>
                     <h4 className="text-secondary font-semibold text-lg mb-4 flex items-center gap-2">
                       <span className="w-2 h-2 rounded-full bg-secondary"></span>
-                      {exp.company}
+                      {exp.link ? (
+                        <a href={exp.link} target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-primary transition-colors">
+                          {exp.company}
+                        </a>
+                      ) : (
+                        exp.company
+                      )}
                     </h4>
                     <p className="text-slate-400 leading-relaxed text-base md:text-lg">
                       {exp.description}
